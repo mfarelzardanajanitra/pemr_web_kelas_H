@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang=en">
+<head>
+  <title>Tabel </title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: #f5f0e8;
+      font-family: Georgia, serif;
+      margin: 0;
+    }
+
+    table {
+      border-collapse: collapse;
+      min-width: 620px;
+      border: 2px solid #999;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+    }
+
+    td {
+      border: 1px solid #999;
+      padding: 12px 20px;
+      font-size: 1rem;
+      text-align: center;
+      vertical-align: middle;
+      background: #fff;
+      color: #222;
+    }
+
+    /* Warna sel khusus */
+    .merah    { background:#e02020; color: #fff; font-weight: bold; font-size: 1.1rem; }
+    .oranye   { background: #e88c00; color: #7a3c00; font-weight: bold; font-size: 1.1rem; }
+    .biru     { background: #2979d0; color: #fff; font-style: italic; font-size: 1rem; padding: 40px 24px; }
+    .hijau    { background: #1a7a1a; color: #fff; font-weight: bold; font-size: 1.1rem; }
+    .kuning   { background: #f0d000; }
+    .tebal    { font-weight: bold; }
+    .garis    { text-decoration: underline; }
+
+    .waktu {
+      margin-top: 12px;
+      font-size: 0.9rem;
+      color: #444;
+      font-family: Georgia, serif;
+    }
+  </style>
+</head>
+<body>
+  <table> 
+    <tr>
+      <td>Jika</td>
+      <td class="merah" colspan="2">Kau</td>
+      <td>tak</td>
+      <td>tahu</td>
+    </tr>
+    <tr>
+      <td class="biru" rowspan="5"><em>you can do it, as always</em></td>
+      <td class="oranye" colspan="3">mau</td>
+      <td>kemana,</td>
+    </tr>   
+    <tr>
+      <td>kau</td>
+      <td>tak</td>s
+      <td>akan</td>
+      <td>kemana-</td>
+    </tr>
+    <tr>
+      <td class="hijau" colspan="3">mana</td>
+      <td class="kuning"><strong>bisa gagal</strong></td>
+    </tr>
+    <tr>
+      <td>yang</td>
+      <td class="tebal">berencana</td>
+      <td class="garis">saja</td>
+      <td class="kuning" rowspan="2"></td>
+    </tr>
+    <tr>
+      <td>apalagi</td>
+      <td>yang</td>
+      <td>tidak</td>
+    </tr>
+
+  </table>
+
+  <div class="waktu">Waktu Mulai &nbsp;▶&nbsp; 06. 05. 2026 08:34:00 WIB</div>
+
+</body>
+</html>
